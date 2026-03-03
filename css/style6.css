@@ -1,0 +1,226 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    background-color: #f9f9f9;
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+.plantilla-6 {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.logo-circular {
+    width: 20px;
+    margin-bottom: 40px;
+}
+
+.titulo-principal {
+    font-size: 2.5rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    max-width: 500px;
+}
+
+.descripcion {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 450px;
+}
+
+.botones-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.btn-negro, .btn-blanco {
+    padding: 15px 35px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #1a1a1a;
+}
+
+.btn-negro { 
+    background: #1a1a1a; 
+    color: white; 
+}
+
+
+.btn-blanco { 
+    background: transparent; 
+    color: #1a1a1a; 
+}
+
+
+.features-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-item img { 
+    width: 24px; 
+}
+
+
+.feature-item strong { 
+    display: block; 
+    font-size: 0.9rem; 
+}
+
+
+.feature-item span { 
+    font-size: 0.8rem; 
+    color: #777; 
+}
+
+
+.image-display {
+    position: relative;
+    width: 100%;
+    height: 650px; 
+    display: flex;
+    justify-content: center;
+}
+
+.main-img-wrapper {
+    position: relative;
+    width: 480px;
+    height: 628px;
+    z-index: 5;
+}
+
+.reloj-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+    object-fit: cover;
+}
+
+
+.badge {
+    position: absolute;
+    background: #7367f0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    z-index: 10;
+}
+
+.badge-top { 
+    top: 60px; 
+    right: -40px; 
+}
+
+
+.badge-bottom { 
+    bottom: 80px; 
+    left: -60px; 
+}
+
+
+.stroke-bg { 
+    position: absolute; 
+    top: -25px; 
+    left: 0; 
+    z-index: 1; 
+    width: 310px; 
+}
+
+
+.stroke-fg { 
+    position: absolute; 
+    bottom: -20px; 
+    right: 0; 
+    z-index: 1; 
+    width: 480px; 
+}
+
+
+.star-big { 
+    position: absolute; 
+    top: 0; 
+    left: -65px; 
+    z-index: 6; 
+    width: 137px; 
+}
+
+
+.star-small { 
+    position: absolute; 
+    width: 75px; 
+    z-index: 7; 
+}
+
+
+.star-top { 
+    top: 250px; 
+    left: 20px; 
+}
+
+
+.star-bottom { 
+    bottom: 150px; 
+    right: 20px;
+}
+
+
+@media (min-width: 1024px) {
+    .plantilla-6 {
+        flex-direction: row;
+        align-items: center;
+        padding: 80px;
+        min-height: 100vh;
+    }
+
+    .info-container { 
+        flex: 1; 
+    }
+
+
+    .image-display { 
+        flex: 1; 
+    }
+
+
+    .titulo-principal { 
+        font-size: 4rem; 
+    }
+    
+
+    .features-bar {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
